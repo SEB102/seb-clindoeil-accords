@@ -11,6 +11,7 @@ Qualités reconnues : M, m, 7, maj7, m7, dim, dim7, m7b5, aug, sus2, sus4, 6, m6
 ## Changer d'accord
 - **Barre d'espace** (toujours active, sauf pendant une saisie de texte).
 - **Regard franc** à droite ou à gauche (au choix), tenu environ 0,4 s. Pour rechanger, ramener d'abord le regard vers le centre.
+- **Toucher l'écran** (téléphone, tablette), hors boutons et réglages.
 - Clic sur un accord de la grille.
 La grille tourne en boucle.
 

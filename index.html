@@ -356,6 +356,10 @@ parseGrid();
 // Le clavier doit agir dès le chargement : la page prend le focus, et les listes le rendent après un choix
 document.body.tabIndex = -1; try { window.focus(); document.body.focus(); } catch (e) {}
 document.addEventListener('change', e => { if (e.target.tagName === 'SELECT') e.target.blur(); });
+// Toucher l'écran (tactile) : accord suivant, sauf sur un bouton, une liste, un champ, un lien ou une case de la grille
+document.addEventListener('pointerdown', e => {
+  if (e.pointerType === 'touch' && !e.target.closest('button, input, select, textarea, a, label, .cell')) nextChord();
+});
 // Barre d'espace : accord suivant (sauf pendant une saisie de texte)
 window.addEventListener('keydown', e => {
   if (e.code === 'Space' && !e.metaKey && !e.ctrlKey && !e.altKey && !/^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || ''))) { e.preventDefault(); if (!e.repeat) nextChord(); }
